@@ -6,8 +6,7 @@
 
 I build end-to-end data products—from exploratory analysis and feature engineering to explainable models, APIs, testing, and cloud deployment.
 
-[![Portfolio](https://img.shields.io/badge/Explore-My_Projects-0A66C2?style=for-the-badge&logo=github)](https://github.com/akashsmb10?tab=repositories)
-[![UPIShield Demo](https://img.shields.io/badge/Live_Demo-UPIShield-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://upishield-oejrj772uqp5hvmwbjsmhv.streamlit.app/)
+
 
 </div>
 
