@@ -1,66 +1,44 @@
 <div align="center">
 
-# Hi, I'm Akash Bailwad 👋
+# Akash Bailwad
 
-### Data Science · Machine Learning · Analytics
+### Data Analytics · Product Analytics · Applied Machine Learning
 
-I build end-to-end data products—from exploratory analysis and feature engineering to explainable models, APIs, testing, and cloud deployment.
-
-
+I use SQL, Python, statistics, and machine learning to turn data into clear product and business decisions.
 
 </div>
 
 ## About me
 
-- 🎯 Focused on practical machine learning, explainable AI, and data analytics
-- 🧠 Comfortable taking projects from raw data to reproducible, deployed applications
-- 🔍 Interested in fraud detection, customer analytics, forecasting, and responsible ML
-- 📍 Based in Warangal, India
+- Building reproducible analytics and machine-learning projects at NIT Warangal
+- Interested in product experimentation, player behavior, forecasting, anomaly detection, and responsible ML
+- Comfortable working from raw data and metric definitions through validation, visualization, and decision reporting
+- Based in Warangal, India
 
 ## Featured projects
 
-| Project | What it demonstrates | Stack |
+| Project | What I built | Methods and tools |
 |---|---|---|
-| [UPIShield](https://github.com/akashsmb10/UPIShield) · [Live demo](https://upishield-oejrj772uqp5hvmwbjsmhv.streamlit.app/) | Behavioral transaction anomaly detection, explainable hybrid risk scoring, temporal validation, API and cloud deployment | Python, scikit-learn, FastAPI, Streamlit, AWS |
-| [Multi-location Visibility Prediction](https://github.com/akashsmb10/multi-location-visibility-prediction) | Atmospheric visibility prediction with model interpretation, testing, and deployment | Python, SHAP, FastAPI, ML |
-| [PhishGuard AI](https://github.com/akashsmb10/PhishGuard-AI) | Robust phishing-URL detection with explainability and multi-source evaluation | XGBoost, SHAP, FastAPI |
-| [Marketplace SQL Analytics](https://github.com/akashsmb10/marketplace-sql-analytics) | Revenue, retention, delivery, and customer-segmentation analysis | MySQL, Power BI, Analytics |
+| [Mobile Game Onboarding Experiment](https://github.com/akashsmb10/ea-mobile-game-analytics) | Evaluated a randomized onboarding change across 12,000 synthetic players and recommended continuing the experiment because D7 retention remained inconclusive | SQL, Python, A/B testing, confidence intervals, bootstrap analysis, power analysis |
+| [Live-Service Game Health Analytics](https://github.com/akashsmb10/live-service-game-health-analytics) | Built a monitoring workflow for 25,000 synthetic players covering engagement, revenue, releases, live events, incidents, and segment-level root-cause attribution | SQL, Python, time-series forecasting, anomaly detection, backtesting |
+| [UPIShield](https://github.com/akashsmb10/UPIShield) | Developed a transaction-risk system with behavioral anomaly detection, explainable scoring, temporal validation, an API, and a deployed interface | Python, scikit-learn, FastAPI, Streamlit, AWS |
+| [Enterprise Knowledge Copilot](https://github.com/akashsmb10/enterprise-knowledge-copilot) | Created an enterprise RAG application with grounded citations, guardrails, evaluation, and separate API and user-interface layers | Python, LangGraph, ChromaDB, FastAPI, Streamlit |
+| [Marketplace SQL Analytics](https://github.com/akashsmb10/marketplace-sql-analytics) | Analyzed revenue, retention, delivery performance, and customer segments in an end-to-end business-intelligence workflow | MySQL, Power BI, analytics |
 
-## Toolbox
+## Core skills
 
-**Languages and data**
+**Analytics:** SQL, exploratory data analysis, KPI design, cohort analysis, A/B testing, statistical inference, forecasting, and data visualization
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+**Python:** pandas, NumPy, SciPy, scikit-learn, XGBoost, Matplotlib, Seaborn, and SHAP
 
-**Machine learning and visualization**
+**Applications and delivery:** FastAPI, Flask, Streamlit, Git, GitHub Actions, testing, and AWS
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EB5B28?style=flat-square)
-![SHAP](https://img.shields.io/badge/SHAP-Explainable_AI-6C63FF?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+## What I value
 
-**Applications and delivery**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## GitHub snapshot
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akashsmb10&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Akash's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashsmb10&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Akash's most-used languages" />
-</div>
+I aim to make each project reproducible and decision-focused. My repositories document assumptions, validation steps, limitations, and the difference between an observed association and a causal conclusion.
 
 ---
 
 <div align="center">
-  <strong>Open to collaborating on data science, machine learning, and analytics projects.</strong>
-  <br />
-  <a href="https://github.com/akashsmb10?tab=repositories">View all repositories</a>
+  <a href="https://github.com/akashsmb10?tab=repositories">Explore all repositories</a>
 </div>
